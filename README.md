@@ -1,11 +1,8 @@
 ### Jayaram Ranganathan here, hi there 👋
 
-Product leader, 20 years in, 11+ in product. ML products for credit risk at HSBC; before that, consumer apps with 20M users at Isha. I build AI side projects here, on my own time.
+### Side projects, built on my own time
 
 **[Credit Strategy Agent](https://github.com/jayaramAI33/credit-strategy-agent)**: a Claude Opus 5.5 agent that proposes credit-policy tests inside a locked risk appetite and stops for a person to approve.
-
-[LinkedIn](https://www.linkedin.com/in/jayaram101)
-
 
 
 <!--
